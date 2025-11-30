@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Manual de Usuario Eclipse BIRT Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 600;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 0.4em;
+        }
+
+        .subtitulo {
+            text-align: center;
+            font-size: 1.1em;
+            margin-bottom: 2em;
+        }
+
+        .portada {
+            text-align: center;
+            margin-bottom: 3em;
+        }
+
+        .portada p {
+            margin: 0.2em 0;
+        }
+
+        .seccion {
+            margin-bottom: 2em;
+        }
+
+        .seccion p {
+            text-align: justify;
+        }
+
+        .referencias p {
+            text-indent: -1.5em;
+            margin-left: 1.5em;
+        }
+
+        hr {
+            margin: 2em 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Portada -->
+    <section class="portada">
+        <h1>Minería de Datos</h1>
+        <div class="subtitulo">Actividad de unidad – Individual unidad 5</div>
+
+        <p><strong>Autor:</strong> Andrés Vásquez Carvajal</p>
+        <p><strong>Institución:</strong> Universidad Católica de Colombia</p>
+        <p><strong>Docente:</strong> Edwin Fernando González Martínez</p>
+        <p><strong>Fecha:</strong> 30 de noviembre de 2025</p>
+    </section>
+
+    <hr />
+
+    <!-- Contenido del blog -->
+
+    <section class="seccion">
+        <h2>Presentación</h2>
+        <p>
+            El presente blog desarrolla un manual de usuario para Eclipse BIRT Project, una herramienta utilizada en procesos
+            de inteligencia de negocios y visualización de datos. Se fundamenta en la documentación oficial publicada por Eclipse Foundation (2023).
+        </p>
+        
+    </section>
+
+    <section class="seccion">
+        <h2>Introducción</h2>
+        <p>
+            En el contexto de la analítica de datos y los procesos de minería de datos, la presentación de información constituye
+            un componente esencial dentro del ciclo de vida del análisis. Las organizaciones requieren herramientas que permitan
+            transformar los datos almacenados en estructuras como el Data Warehouse en reportes claros, dinámicos y accesibles
+            para los diferentes tipos de usuarios.
+        </p>
+        <p>
+            Eclipse BIRT (Business Intelligence and Reporting Tools) es un proyecto de código abierto diseñado para la creación
+            y ejecución de informes profesionales. Según Eclipse Foundation (2023), BIRT forma parte del ecosistema Eclipse y
+            está integrado por un diseñador de reportes y un motor de ejecución, permitiendo conectarse a múltiples fuentes de
+            datos y generar visualizaciones y documentos en diversos formatos. Gracias a su enfoque visual y a sus capacidades
+            de integración, BIRT se convierte en una herramienta relevante para quienes desarrollan productos analíticos,
+            dashboards o resultados derivados de modelos en minería de datos.
+        </p>
+    </section>
+
+    <section class="seccion">
+        <h2>Desarrollo de la actividad</h2>
+
+        <h3>Descripción de la herramienta</h3>
+        <p>
+            Eclipse BIRT es un entorno de generación de informes que opera como proyecto de código abierto dentro de la
+            plataforma Eclipse. De acuerdo con Eclipse Foundation (2023), la herramienta está compuesta por dos elementos
+            principales: <em>BIRT Report Designer</em> y <em>BIRT Runtime</em>. El primero permite diseñar informes a partir de
+            una interfaz visual integrada en Eclipse IDE, mientras que el segundo facilita la ejecución de esos informes dentro
+            de aplicaciones Java o entornos web.
+        </p>
+        <p>
+            Esta arquitectura orientada a reportes hace posible integrar visualizaciones en sistemas empresariales que consumen
+            datos provenientes de un Data Warehouse o de procesos de extracción, transformación y cargue (ETL), lo que la
+            convierte en un componente práctico para soluciones de inteligencia de negocios.
+        </p>
+
+        <h3>Funcionalidades principales</h3>
+
+        <h4>Conectividad a múltiples fuentes de datos</h4>
+        <p>
+            Según Eclipse Foundation (2023b), BIRT admite conexiones JDBC a bases de datos comerciales y de código abierto,
+            así como orígenes XML y servicios web. Estas fuentes se gestionan mediante <em>Data Sources</em>, y los datos se
+            estructuran a través de <em>Data Sets</em>, que suelen basarse en consultas SQL. Esta capacidad de conectividad
+            permite integrar en un mismo informe información procedente de diferentes sistemas.
+        </p>
+
+        <h4>Diseño visual con enfoque WYSIWYG</h4>
+        <p>
+            El diseñador de reportes incorpora un enfoque WYSIWYG, que permite visualizar el reporte durante su construcción.
+            Eclipse Foundation (2023) indica que esta característica reduce la complejidad del diseño y favorece la creación
+            de informes profesionales sin depender de programación avanzada. El usuario puede organizar tablas, textos, listas,
+            imágenes y otros elementos mediante operaciones de arrastrar y soltar.
+        </p>
+
+        <h4>Biblioteca de gráficos</h4>
+        <p>
+            La herramienta incluye gráficos de barras, líneas, pastel y visualizaciones avanzadas que permiten representar
+            datos de manera más comprensible. Estos elementos son especialmente útiles en proyectos de minería de datos en los
+            que se deben comunicar patrones, tendencias o comparaciones entre variables.
+        </p>
+
+        <h4>Exportación en múltiples formatos</h4>
+        <p>
+            De acuerdo con Eclipse Foundation (2023), los informes generados en BIRT pueden exportarse a HTML, PDF, Word y
+            Excel. Esta característica facilita la distribución de resultados analíticos en diferentes contextos, como
+            presentaciones, reportes ejecutivos o documentos de soporte técnico.
+        </p>
+
+        <h4>Parámetros e interactividad</h4>
+        <p>
+            Los parámetros permiten que los informes sean dinámicos y filtrables. La documentación describe que el usuario
+            final puede modificar criterios de consulta, como rangos de fechas o categorías de análisis, sin alterar la
+            estructura del reporte (Eclipse Foundation, 2023). Esto aporta flexibilidad en la exploración de resultados.
+        </p>
+
+        <h3>Uso de la herramienta</h3>
+
+        <h4>Data Explorer</h4>
+        <p>
+            El módulo <em>Data Explorer</em> organiza las fuentes, conjuntos de datos y parámetros utilizados en la creación
+            del informe. Según Eclipse Foundation (2023b), esta vista actúa como el repositorio principal donde se administran
+            los elementos lógicos del reporte, lo que facilita el mantenimiento y la reutilización de componentes.
+        </p>
+
+        <h4>Área de diseño del reporte</h4>
+        <p>
+            En el área de diseño se insertan tablas, gráficos, imágenes y estructuras visuales. Eclipse Foundation (2023)
+            explica que la herramienta permite personalizar estilos, secciones y formatos manteniendo la flexibilidad necesaria
+            para informes analíticos, lo que facilita adaptar la presentación a las necesidades específicas de cada organización.
+        </p>
+
+        <h3>Requisitos y configuración</h3>
+
+        <h4>Requisitos técnicos</h4>
+        <p>
+            La instalación de BIRT requiere un sistema operativo compatible (Windows, Linux o macOS), un <em>Java Development
+            Kit</em> (JDK) y la versión <em>Eclipse IDE for Java and Report Developers</em>. Este paquete, según Eclipse
+            Foundation (2023a), incluye las funciones necesarias para desarrollar informes con BIRT sin requerir componentes
+            adicionales.
+        </p>
+
+        <h4>Instalación</h4>
+        <p>
+            El instalador debe descargarse desde el repositorio oficial del proyecto Eclipse. Eclipse Foundation (2023a)
+            recomienda utilizar las distribuciones actualizadas para asegurar la compatibilidad entre el diseñador y el
+            runtime, así como para disponer de las últimas mejoras y correcciones.
+        </p>
+
+        <h4>Configuración de fuentes de datos</h4>
+        <p>
+            El proceso general para configurar una fuente de datos consiste en abrir <em>Data Explorer</em>, crear una nueva
+            <em>Data Source</em>, seleccionar el tipo de conexión (por ejemplo, JDBC) y configurar el driver, la URL y las
+            credenciales necesarias. Este procedimiento está descrito de manera detallada en la documentación de acceso a
+            datos de BIRT (Eclipse Foundation, 2023b).
+        </p>
+
+        <h3>Tipos de informes</h3>
+        <p>
+            Según la documentación oficial (Eclipse Foundation, 2023), BIRT permite generar diferentes tipos de informes:
+        </p>
+        <ul>
+            <li><strong>Tabulares:</strong> estructuras de filas y columnas basadas en consultas SQL.</li>
+            <li><strong>Gráficos:</strong> representaciones visuales de datos numéricos o categóricos.</li>
+            <li><strong>Agrupados:</strong> informes organizados por categorías o jerarquías con resúmenes.</li>
+            <li><strong>Parametrizados:</strong> informes que permiten interacción mediante filtros o listas desplegables.</li>
+            <li><strong>Dashboards:</strong> composiciones de elementos visuales e indicadores en una sola interfaz.</li>
+        </ul>
+
+        <h3>Cómo generar un informe</h3>
+        <p>
+            El proceso general para crear un reporte con BIRT sigue una secuencia estándar (Eclipse Foundation, 2023):
+        </p>
+        <ol>
+            <li>Seleccionar <em>File / New / Report</em> para crear un nuevo informe.</li>
+            <li>Configurar una <em>Data Source</em> en <em>Data Explorer</em>.</li>
+            <li>Crear un <em>Data Set</em> con la consulta o estructura de datos requerida.</li>
+            <li>Diseñar el informe insertando tablas, textos, imágenes o gráficos en el área de diseño.</li>
+            <li>Previsualizar el resultado en la pestaña <em>Preview</em>.</li>
+            <li>Exportar o integrar el informe mediante BIRT Runtime en el formato deseado.</li>
+        </ol>
+        <p>
+            Este flujo de trabajo se ajusta a la etapa de visualización dentro de proyectos de minería de datos, donde los
+            resultados deben ser presentados de forma comprensible y profesional para apoyar la toma de decisiones basada
+            en datos.
+        </p>
+    </section>
+
+    <section class="seccion">
+        <h2>Conclusiones</h2>
+        <p>
+            Eclipse BIRT Project constituye una solución sólida para la elaboración de informes en entornos de minería de datos
+            y analítica. Sus funcionalidades de conectividad, su diseñador visual y su capacidad de exportación permiten que
+            los resultados obtenidos a partir de modelos y consultas sean comunicados de forma clara y estructurada.
+        </p>
+        <p>
+            La integración con Eclipse IDE, el uso de Java y la posibilidad de incorporar reportes en aplicaciones empresariales
+            convierten a BIRT en una herramienta especialmente útil para profesionales de ingeniería de sistemas. Su enfoque
+            de proyecto abierto, respaldado por Eclipse Foundation (2023, 2023a, 2023b), garantiza una base técnica confiable
+            para la construcción de reportes dentro de soluciones de Business Intelligence y Data Warehouse.
+        </p>
+    </section>
+
+    <section class="seccion referencias">
+        <h2>Bibliografía</h2>
+        <p>
+            Eclipse Foundation. (2023). <em>Eclipse BIRT: Business Intelligence and Reporting Tools</em>.
+            https://www.eclipse.org/birt/
+        </p>
+        <p>
+            Eclipse Foundation. (2023a). <em>Eclipse IDE for Java and Report Developers</em>.
+            https://projects.eclipse.org/projects/technology.birt
+        </p>
+        <p>
+            Eclipse Foundation. (2023b). <em>BIRT Data Access Documentation</em>.
+            https://projects.eclipse.org/projects/technology.birt
+        </p>
+    </section>
+
+</body>
+</html>
